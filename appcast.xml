@@ -6,6 +6,37 @@
         <description>Lab Assistant updates</description>
         <language>en</language>
         <item>
+            <title>2.9</title>
+            <pubDate>Sun, 29 Nov 2026 13:55:57 +1100</pubDate>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>2.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p style="font-weight:600;margin:12px 0 6px">What's New</p>
+<ul>
+<li style="margin-bottom:6px">Fade &amp; Stop is now Triggers, and also sets what a running cue does when triggered again: stop, hard stop and restart, devamp and more, with second trigger on release (second trigger needs QLab 5)</li>
+<li style="margin-bottom:6px">In a short window, Run All and the progress bar stay in view and the module list scrolls</li>
+</ul>
+<p style="font-weight:600;margin:12px 0 6px">Fixes</p>
+<ul>
+<li style="margin-bottom:6px">Cue Numbering, Triggers and Continue Mode come back with their last setting when switched on again after a quit</li>
+<li style="margin-bottom:6px">Two keyword categories can no longer share a name</li>
+<li style="margin-bottom:6px">Routing and Group Cues say when Keyword Categories needs switching on</li>
+<li style="margin-bottom:6px">Mint renames a cue whose file has a space before the extension, such as "Song .wav"</li>
+<li style="margin-bottom:6px">Restore Previous Order no longer replays the completion sheet and chime when the reordered cues are gone</li>
+<li style="margin-bottom:6px">Run All no longer lists Notes when its only ticked module is hidden</li>
+<li style="margin-bottom:6px">Colour Code no longer shows a colour as cleared when QLab refused the change</li>
+<li style="margin-bottom:6px">A Group Cues group that QLab refuses to make is now named in Results, along with the groups not made after it</li>
+<li style="margin-bottom:6px">A cue with a missing file no longer adds about 100 hours to a group's length</li>
+</ul>
+<p style="font-weight:600;margin:12px 0 6px">Known Issues</p>
+<ul>
+<li style="margin-bottom:6px">With more than one workspace open, Lab Assistant works on the front one. Keep one workspace open, or make sure the one you want is in front</li>
+</ul>
+            ]]></description>
+            <enclosure url="https://github.com/BSKapps/labassistant-updates/releases/download/v2.9/Lab.Assistant.2.9.zip" length="48096565" type="application/octet-stream" sparkle:edSignature="dYNlh8BkQ68F55+zcl2mFDdsCm1/bA/FKqc5bHztYJHu44RZae0MZuujAx7Nc6zmC2HzLxNX5I3lOX8SrVZ1Dw=="/>
+        </item>
+        <item>
             <title>2.8</title>
             <pubDate>Tue, 06 Oct 2026 19:51:38 +1100</pubDate>
             <sparkle:version>13</sparkle:version>
