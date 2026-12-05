@@ -6,6 +6,30 @@
         <description>Lab Assistant updates</description>
         <language>en</language>
         <item>
+            <title>2.10</title>
+            <pubDate>Sat, 05 Dec 2026 23:04:13 +1100</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>2.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p style="font-weight:600;margin:12px 0 6px">What's New</p>
+<ul>
+<li style="margin-bottom:6px">Levels warns when selected cues have a QLab Audio Trim set, on the Levels page and in Results</li>
+<li style="margin-bottom:6px">The Levels page shows the show's QLab volume limits</li>
+<li style="margin-bottom:6px">Small text is a little larger throughout</li>
+</ul>
+<p style="font-weight:600;margin:12px 0 6px">Fixes</p>
+<ul>
+<li style="margin-bottom:6px">Capped level warnings now point to Volume Limits in QLab Workspace Settings</li>
+</ul>
+<p style="font-weight:600;margin:12px 0 6px">Known Issues</p>
+<ul>
+<li style="margin-bottom:6px">With more than one workspace open, Lab Assistant works on the front one. Keep one workspace open, or make sure the one you want is in front</li>
+</ul>
+            ]]></description>
+            <enclosure url="https://github.com/BSKapps/labassistant-updates/releases/download/v2.10/Lab.Assistant.2.10.zip" length="48180271" type="application/octet-stream" sparkle:edSignature="gw80frG6q6fRMoUYLW+OOh4nFRpqSf5iCs4/yRq30p01tMejopbe/f+GKe7CwjGVnKx8jeyjcVyNKxHugk1FAQ=="/>
+        </item>
+        <item>
             <title>2.9</title>
             <pubDate>Sun, 29 Nov 2026 13:55:57 +1100</pubDate>
             <sparkle:version>14</sparkle:version>
